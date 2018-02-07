@@ -1,2 +1,8 @@
 Cette page wiki ne contient que les points importants du cahier des charges transmis au client le 28 fév. 2018.
 #Exigences
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
