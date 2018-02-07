@@ -1,8 +1,17 @@
 Cette page wiki ne contient que les points importants du cahier des charges transmis au client le 28 fév. 2018.
+
 # Exigences
-Some basic Git commands are:
-```
-git status
-git add
-git commit
-```
+
+# 1. Exigences logicielles
+
+     - Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles;
+     - L’application doit permettre à un utilisateur de se connecter grâce à un fournisseur d'accès tel que Google, Faceboog, Tweeter;
+     - Le logiciel doit pouvoir enregistrer une adhésion d'un membre;
+     - L'application doit pouvoir facturer le membre avec un système de paiement par carte de crédit;
+     - Le système doit permettre aux membres de pouvoir de visualiser et modifier leurs informations personnelles; 
+     - L’application doit être disponible sur le web;
+     - Le système doit envoyer des courriels automatiques pour tous les membres ou les adhésions se terminant dans les trois semaines;
+
+# 2. Exigences utilisateurs
+
+     - Le système doit permettre à un utilisateur d'avoir accès à la liste des membres;
